@@ -10,7 +10,7 @@ changes.
 
 **All data is fictional sample data** (customers, cars, trains, alerts). No BNSF systems are connected.
 
-**[One-page summary with demo videos](ONE_PAGER.md)**
+**[One-page summary](ONE_PAGER.md)** · **[Watch the demo videos](https://satyacmarivada-creator.github.io/bnsf-agent-ui/)**
 
 ![Session 2: affected cars and a customer notice](docs/demo-2-affected-cars-and-notice.jpg)
 

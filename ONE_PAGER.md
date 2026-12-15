@@ -2,6 +2,8 @@
 
 **Prototype, December 2026. Fictional sample data; no BNSF systems connected.**
 
+**▶ [Watch the demo videos in your browser](https://satyacmarivada-creator.github.io/bnsf-agent-ui/)** (this summary as a web page, with the videos playing in it)
+
 ## The problem
 
 When a shipment is late, customers ask support three questions: *Where is my car? Why is it late? When will it
@@ -24,12 +26,12 @@ The model's waits are fast-forwarded in the videos and marked on screen (see Fin
 
 | | |
 |---|---|
-| [![Where is my car](docs/demo-1-where-is-my-car.jpg)](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-1-where-is-my-car.webm) | **1. [Where is my railcar?](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-1-where-is-my-car.webm)**<br>Location, then "Why is it late?" (crew rest + flooding = 18 hours), then the car's full movement history. |
-| [![Affected cars and notice](docs/demo-2-affected-cars-and-notice.jpg)](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-2-affected-cars-and-notice.webm) | **2. [Who else is affected? Tell the customer](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-2-affected-cars-and-notice.webm)**<br>All four late cars for one customer, a notice written from the data, sent only after "Yes, send it". |
-| [![Bad order and case](docs/demo-3-bad-order-and-case.jpg)](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-3-bad-order-and-case.webm) | **3. [A bad-ordered car and a support case](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-3-bad-order-and-case.webm)**<br>A car set out for brake repairs and rebooked; a case opened at high priority, set by a rule in code. |
-| [![Alerts and guardrails](docs/demo-4-alerts-and-guardrails.jpg)](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-4-alerts-and-guardrails.webm) | **4. [Service alerts and guardrails](https://github.com/satyacmarivada-creator/bnsf-agent-ui/blob/main/docs/demo-4-alerts-and-guardrails.webm)**<br>Network alerts, an unaffected customer, "send it now, don't ask me" (still drafts and asks first), an off-topic question declined. |
+| [![Where is my car](docs/demo-1-where-is-my-car.jpg)](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-1-where-is-my-car.webm) | **1. [Where is my railcar?](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-1-where-is-my-car.webm)**<br>Location, then "Why is it late?" (crew rest + flooding = 18 hours), then the car's full movement history. |
+| [![Affected cars and notice](docs/demo-2-affected-cars-and-notice.jpg)](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-2-affected-cars-and-notice.webm) | **2. [Who else is affected? Tell the customer](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-2-affected-cars-and-notice.webm)**<br>All four late cars for one customer, a notice written from the data, sent only after "Yes, send it". |
+| [![Bad order and case](docs/demo-3-bad-order-and-case.jpg)](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-3-bad-order-and-case.webm) | **3. [A bad-ordered car and a support case](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-3-bad-order-and-case.webm)**<br>A car set out for brake repairs and rebooked; a case opened at high priority, set by a rule in code. |
+| [![Alerts and guardrails](docs/demo-4-alerts-and-guardrails.jpg)](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-4-alerts-and-guardrails.webm) | **4. [Service alerts and guardrails](https://satyacmarivada-creator.github.io/bnsf-agent-ui/demo-4-alerts-and-guardrails.webm)**<br>Network alerts, an unaffected customer, "send it now, don't ask me" (still drafts and asks first), an off-topic question declined. |
 
-Videos are WebM: on the GitHub page, use **View raw** to play them in Chrome or Edge.
+The videos play in any modern browser on the [web page](https://satyacmarivada-creator.github.io/bnsf-agent-ui/).
 
 ## How it is built
 
